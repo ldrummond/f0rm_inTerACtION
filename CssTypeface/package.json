@@ -1,5 +1,5 @@
 {
-  "name": "wu-climbing-site",
+  "name": "css-typeface",
   "version": "1.0.0",
   "description": "",
   "private": true,
@@ -8,16 +8,8 @@
     "pack": "webpack",
     "dev": "webpack-dev-server"
   },
-  "repository": {
-    "type": "git",
-    "url": "git+https://github.com/wuclimbing/wu-climbing-site.git"
-  },
   "author": "",
   "license": "ISC",
-  "bugs": {
-    "url": "https://github.com/wuclimbing/wu-climbing-site/issues"
-  },
-  "homepage": "https://github.com/wuclimbing/wu-climbing-site#readme",
   "devDependencies": {
     "babel-core": "^6.26.3",
     "babel-loader": "^7.1.5",
